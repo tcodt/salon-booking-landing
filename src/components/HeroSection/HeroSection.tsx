@@ -26,11 +26,11 @@ const HeroSection = () => {
             className="text-4xl md:text-5xl font-bold mb-4"
             style={{ color: "#19705D" }}
           >
-            بهترین سالن آرایشگاه در شهر
+            مدیریت هوشمند، زیبایی بی‌نقص
           </h1>
           <p className="text-lg mb-8 text-gray-600">
-            تجربه‌ای لوکس و حرفه‌ای برای مراقبت از ظاهر شما. خدمات شستشو،
-            کوتاهی، رنگ و اصلاح صورت با بهترین مواد اولیه
+            اپلیکیشن نارژین یک راهکار هوشمند برای مدیریت و رزرو آنلاین خدمات
+            آرایشگاهی است.
           </p>
           <div className="flex flex-col sm:flex-row space-y-reverse space-y-4 sm:space-y-0 sm:space-x-reverse sm:space-x-4 gap-4">
             <a

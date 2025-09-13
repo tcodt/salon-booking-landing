@@ -4,7 +4,7 @@ const Header = () => {
   const [mobileMenuOpen, setMobileMenuOpen] = useState<boolean>(false);
 
   return (
-    <header className="bg-white shadow-sm">
+    <header className="bg-white shadow-sm relative">
       <div className="container mx-auto px-4 py-4 flex justify-between items-center">
         <div className="flex items-center">
           <div className="w-16 h-16 rounded-full flex items-center justify-center border shadow-sm">
@@ -93,7 +93,7 @@ const Header = () => {
 
         {/* Mobile Navigation */}
         {mobileMenuOpen && (
-          <div className="md:hidden bg-white shadow-lg">
+          <div className="md:hidden bg-white rounded shadow-lg absolute top-full left-4">
             <div className="container mx-auto px-4 py-2 flex flex-col space-y-3">
               <a
                 href="#services"

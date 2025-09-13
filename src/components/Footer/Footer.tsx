@@ -20,7 +20,8 @@ const Footer = () => {
               </span>
             </div>
             <p className="mt-2 text-gray-400">
-              تجربه‌ای بی‌نظیر در آرایش و مراقبت از آقایان
+              اپلیکیشن نارژین یک راهکار هوشمند برای مدیریت و رزرو آنلاین خدمات
+              آرایشگاهی است.
             </p>
           </div>
           <div className="text-center md:text-left">

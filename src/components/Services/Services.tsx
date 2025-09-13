@@ -1,3 +1,8 @@
+import { MdManageHistory, MdOutlineAccountBalance } from "react-icons/md";
+import { ImUsers } from "react-icons/im";
+import { GiNotebook, GiReceiveMoney } from "react-icons/gi";
+import { FaBrain } from "react-icons/fa6";
+
 const Services = () => {
   return (
     <section id="services" className="py-16 bg-white">
@@ -15,41 +20,43 @@ const Services = () => {
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
           {[
             {
-              title: "کوتاهی مو",
-              desc: "کوتاهی مدرن و حرفه‌ای با جدیدترین تکنیک‌ها",
-              icon: "✂️",
+              title: "مدیریت هوشمند",
+              desc: "دیگه وقت خالی نداری",
+              icon: <MdManageHistory />,
             },
             {
-              title: "رنگ مو",
-              desc: "رنگ‌های با کیفیت و ماندگار با کمترین آسیب به مو",
-              icon: "🎨",
+              title: "سامانه حسابداری",
+              desc: "همه درآمد و هزینه‌هات رو دقیق ببین",
+              icon: <MdOutlineAccountBalance />,
             },
             {
-              title: "اصلاح صورت",
-              desc: "اصلاح حرفه‌ی صورت با تیغ و مواد مرغوب",
-              icon: "🧔",
+              title: "لیست مشتریان",
+              desc: "همیشه با مشتریات در ارتباط باش",
+              icon: <ImUsers />,
             },
             {
-              title: "ماساژ سر",
-              desc: "ماساژ آرامش‌بخش سر برای کاهش استرس",
-              icon: "💆‍♂️",
+              title: "رزرو آسان",
+              desc: "وقت آرایشگاهت رو در چند ثانیه رزرو کن",
+              icon: <GiNotebook />,
             },
             {
-              title: "شستشوی مو",
-              desc: "شستشوی حرفه‌ای با شامپوهای مخصوص",
-              icon: "🚿",
+              title: "مدیریت مالی",
+              desc: "بهترین شکل کیف پول مدیریت کن",
+              icon: <GiReceiveMoney />,
             },
             {
-              title: "درمان مو",
-              desc: "درمان‌های تخصصی برای سلامت و زیبایی مو",
-              icon: "💊",
+              title: "استقاده از هوش مصنوعی",
+              desc: "با هوش مصنوعی مشاوره بگیر",
+              icon: <FaBrain />,
             },
           ].map((service, index) => (
             <div
               key={index}
               className="bg-gray-50 p-6 rounded-xl shadow-sm hover:shadow-md transition"
             >
-              <div className="text-3xl mb-4">{service.icon}</div>
+              <div className="text-[3rem] mb-4" style={{ color: "#19705D" }}>
+                {service.icon}
+              </div>
               <h3
                 className="text-xl font-bold mb-2"
                 style={{ color: "#19705D" }}
